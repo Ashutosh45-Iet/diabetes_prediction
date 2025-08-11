@@ -66,6 +66,15 @@ The dataset contains diagnostic measurements from female patients of Pima Indian
 | **F1-score** | 0.647   |
 
 
+## ⚙️ How to Run
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Ashutosh45-Iet/house-price-prediction_using_regression.git
+   cd house-price-prediction_using_regression
+   
+---
+
 ## ✍️ Author
 
 **Ashutosh Yadav**  
